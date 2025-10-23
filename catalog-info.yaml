@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: testrepo
+spec:
+  type: asd
+  owner: rett_i_kartet_-_team_lead
+  lifecycle: development
